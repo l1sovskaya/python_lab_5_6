@@ -1,0 +1,42 @@
+{
+    "101": {
+        "items_count": 3,
+        "weight": 45.0
+    },
+    "102": {
+        "items_count": 1,
+        "weight": 20.0
+    },
+    "103": {
+        "items_count": 2,
+        "weight": 30.5
+    },
+    "104": {
+        "items_count": 4,
+        "weight": 60.0
+    },
+    "105": {
+        "items_count": 1,
+        "weight": 26.0
+    },
+    "106": {
+        "items_count": 2,
+        "weight": 28.0
+    },
+    "107": {
+        "items_count": 5,
+        "weight": 75.0
+    },
+    "108": {
+        "items_count": 1,
+        "weight": 15.0
+    },
+    "109": {
+        "items_count": 3,
+        "weight": 46.5
+    },
+    "110": {
+        "items_count": 2,
+        "weight": 31.0
+    }
+}
